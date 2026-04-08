@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Projets</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="container nav-container">
+        <h1>Mes Projets</h1>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="projets.html">Projets</a>
+            <a href="contacts.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- 🔹 LISTE DES PROJETS -->
+<section id="liste" class="section container">
+    <h2>Projets réalisés</h2>
+
+    <div class="cards">
+
+        <a href="#p1" class="card">
+            <h3>Projet 1</h3>
+            <p>Poubelle intelligente (Systèmes embarqués)</p>
+        </a>
+
+        <a href="#p2" class="card">
+            <h3>Projet 2</h3>
+            <p>Landing page moderne</p>
+        </a>
+
+        <a href="#p3" class="card">
+            <h3>Projet 3</h3>
+            <p>Portfolio personnel</p>
+        </a>
+
+    </div>
+</section>
+
+<!-- 🔹 DETAIL PROJET 1 -->
+<section id="p1" class="project-detail">
+    <div class="container">
+
+        <h2>Projet 1 : Poubelle intelligente connectée</h2>
+
+        <img src="../images/POUBELLE INTELLIGENTE.jpeg" alt="Projet 1" class="project-img">
+
+        <p>
+            Ce projet consiste à concevoir une <strong>poubelle intelligente</strong> basée sur un système embarqué.
+            Le système ouvre automatiquement le couvercle lorsqu’une présence est détectée à environ 5 cm.
+        </p>
+
+        <p>
+            Les données sont affichées sur un écran LCD et le système est contrôlé par un microcontrôleur ESP32
+            avec connexion WiFi.
+        </p>
+
+        <h3>Matériel utilisé :</h3>
+        <ul>
+            <li>ESP32</li>
+            <li>Capteur ultrason</li>
+            <li>Écran LCD</li>
+            <li>Capteur DHT11</li>
+            <li>LEDs</li>
+            <li>Connexion WiFi</li>
+        </ul>
+
+        <h3>Démonstration :</h3>
+        <video controls class="project-video">
+            <source src="../videos/video.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+
+    </div>
+</section>
+
+<!-- 🔹 DETAIL PROJET 2 -->
+
+        <!-- 🔹 DETAIL PROJET 2 -->
+<section id="p2" class="project-detail">
+    <div class="container">
+
+        <h2>Projet 2 : Mini serveur DNS (simulation locale)</h2>
+
+        <img src="../images/DNS.jpeg" alt="Mini serveur DNS" class="project-img">
+
+        <p>
+            Création d’un programme simulant un serveur DNS simplifié capable de retourner une adresse IP
+            à partir d’un nom de domaine en utilisant une base de données locale (dictionnaire).
+        </p>
+
+        <h3>🧠 Objectif</h3>
+        <p>
+            Développer un système qui reçoit un nom de domaine et retourne l’adresse IP correspondante,
+            ou un message indiquant que le domaine n’existe pas.
+        </p>
+
+        <h3>⚙️ Fonctionnement</h3>
+        <ul>
+            <li>L’utilisateur entre un nom de domaine (ex: google.com)</li>
+            <li>Le programme recherche dans une table DNS locale</li>
+            <li>Si le domaine existe → retour de l’adresse IP</li>
+            <li>Sinon → affichage du message "non trouvé"</li>
+        </ul>
+
+        <h3>💻 Technologies utilisées :</h3>
+        <ul>
+            <li>Python</li>
+            <li>Dictionnaire (table DNS locale)</li>
+        </ul>
+
+    </div>
+</section>
+<!-- 🔹 DETAIL PROJET 3 -->
+<!-- 🔹 DETAIL PROJET 3 -->
+<section id="p3" class="project-detail">
+    <div class="container">
+
+        <h2>Projet 3 : Portfolio personnel</h2>
+
+        <img src="../images/coumba.jpeg" alt="Portfolio personnel" class="project-img">
+
+        <p>
+            Développement d’un portfolio personnel moderne et responsive permettant de présenter
+            mon profil, mes compétences techniques ainsi que l’ensemble de mes projets réalisés.
+            Ce projet met en avant une interface claire, structurée et adaptée à tous les supports (mobile, tablette, desktop).
+        </p>
+
+        <h3>🎯 Objectifs du projet</h3>
+        <ul>
+            <li>Présenter mon profil de manière professionnelle</li>
+            <li>Mettre en valeur mes projets réalisés</li>
+            <li>Améliorer ma visibilité en ligne</li>
+            <li>Structurer mes compétences techniques</li>
+        </ul>
+
+        <h3>⚙️ Fonctionnalités</h3>
+        <ul>
+            <li>Page d’accueil avec présentation</li>
+            <li>Section projets détaillée</li>
+            <li>Page de contact</li>
+            <li>Navigation simple et intuitive</li>
+            <li>Design responsive adapté à tous les écrans</li>
+        </ul>
+
+        <h3>💻 Technologies utilisées</h3>
+        <ul>
+            <li>HTML5 (structure)</li>
+            <li>CSS3 (mise en forme et design)</li>
+            <li>Responsive Design (adaptation mobile/desktop)</li>
+        </ul>
+
+    </div>
+</section>
+
+<!-- 🔹 BOUTON RETOUR UNIQUE -->
+<div class="container global-retour">
+    <a href="#liste" class="btn-retour">← Retour aux projets</a>
+</div>
+
+<footer>
+    <p>© 2026 - Coumba</p>
+</footer>
+
+</body>
+</html>
